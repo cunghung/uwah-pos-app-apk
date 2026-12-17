@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "url": "https://raw.githubusercontent.com/cunghung/uwah-pos-app-apk/main/uwah-pos-app.apk",
-  "note": "修好「第一次更新打開允許安裝後沒反應」：回來會自動接著裝"
+  "note": "點下去馬上跑進度條，看得出來有按到"
 }
